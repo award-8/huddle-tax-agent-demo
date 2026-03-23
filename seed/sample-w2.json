@@ -1,0 +1,15 @@
+{
+  "employer_name": { "value": "Campus Dining Services LLC", "confidence": 0.95 },
+  "employer_ein": { "value": "56-1234567", "confidence": 0.92 },
+  "employee_name": { "value": "Jordan Taylor", "confidence": 0.98 },
+  "employee_ssn_last4": { "value": "4589", "confidence": 0.90 },
+  "wages_tips_compensation": { "value": 8500.00, "confidence": 0.97 },
+  "federal_tax_withheld": { "value": 425.00, "confidence": 0.96 },
+  "social_security_wages": { "value": 8500.00, "confidence": 0.95 },
+  "social_security_tax_withheld": { "value": 527.00, "confidence": 0.95 },
+  "medicare_wages": { "value": 8500.00, "confidence": 0.95 },
+  "medicare_tax_withheld": { "value": 123.25, "confidence": 0.95 },
+  "state": { "value": "NC", "confidence": 0.98 },
+  "state_wages": { "value": 8500.00, "confidence": 0.94 },
+  "state_tax_withheld": { "value": 340.00, "confidence": 0.93 }
+}
