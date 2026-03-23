@@ -137,3 +137,9 @@ dist
 # Vite logs files
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
+
+# Project specific
+uploads/
+huddle.db
+huddle.db-wal
+huddle.db-shm

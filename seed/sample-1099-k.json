@@ -1,0 +1,9 @@
+{
+  "platform_name": { "value": "Cameo / Icon Source", "confidence": 0.91 },
+  "gross_amount": { "value": 7500.00, "confidence": 0.95 },
+  "number_of_transactions": { "value": 42, "confidence": 0.88 },
+  "federal_tax_withheld": { "value": 0, "confidence": 0.93 },
+  "state": { "value": "NC", "confidence": 0.85 },
+  "state_gross_amount": { "value": 7500.00, "confidence": 0.82 },
+  "state_tax_withheld": { "value": 0, "confidence": 0.90 }
+}

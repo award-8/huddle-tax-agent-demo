@@ -1,0 +1,9 @@
+{
+  "payer_name": { "value": "Athlete Brand Partners Inc.", "confidence": 0.94 },
+  "payer_tin": { "value": "82-9876543", "confidence": 0.88 },
+  "nonemployee_compensation": { "value": 25000.00, "confidence": 0.96 },
+  "federal_tax_withheld": { "value": 0, "confidence": 0.95 },
+  "state": { "value": "NC", "confidence": 0.90 },
+  "state_income": { "value": 25000.00, "confidence": 0.85 },
+  "state_tax_withheld": { "value": 0, "confidence": 0.92 }
+}

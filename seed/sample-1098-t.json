@@ -1,0 +1,7 @@
+{
+  "institution_name": { "value": "University of North Carolina at Chapel Hill", "confidence": 0.97 },
+  "amounts_billed": { "value": 28000.00, "confidence": 0.94 },
+  "scholarships_grants": { "value": 28000.00, "confidence": 0.93 },
+  "adjustments_prior_year": { "value": 0, "confidence": 0.90 },
+  "student_name": { "value": "Jordan Taylor", "confidence": 0.96 }
+}
